@@ -21,23 +21,23 @@
 > 本区块由工作流每次发布新版本时自动更新。
 
 <!-- HEYBOX-ANALYSIS:START -->
-## Release - 小黑盒 1.3.404 (1159)
+## Release - 小黑盒 1.3.405 (1162)
 
-**文件名**：`Release-1.3.404(1159)-20261209.apk`
+**文件名**：`Release-1.3.405(1162)-20261210.apk`
 
 | 项目 | 值 |
 | --- | --- |
 | 应用名称 | 小黑盒 |
 | 包名 | `com.max.xiaoheihe` |
-| 版本名称 | 1.3.404 |
-| 版本号 | 1159 |
+| 版本名称 | 1.3.405 |
+| 版本号 | 1162 |
 | 最低支持 SDK | API 23（Android 6.0 (Marshmallow)） |
 | 目标 SDK | API 34（Android 14） |
 | 支持 ABI | arm64-v8a |
-| 大小 | 146MB（152456972 字节） |
-| SHA-256 | `cb4d48ecffb411526861619e5cd900bcb7e3176e1e376a5b2471d54ad895c999` |
+| 大小 | 147MB（153327157 字节） |
+| SHA-256 | `f5eb4804812bd7ae09b497da1a86a17de82b06293352a48abe7f2fa8c7856bfe` |
 | 下载源 | https://dl.max-c.com/app/heybox/heybox-release.apk |
-| 抓取日期（北京时间） | 2026-12-09 06:58 |
+| 抓取日期（北京时间） | 2026-12-10 10:11 |
 
 <details><summary>权限列表（55 项）</summary>
 
@@ -100,7 +100,7 @@
 </details>
 ## Beta - 小黑盒 1.3.405 (1162)
 
-**文件名**：`Beta-1.3.405(1162)-20261209.apk`
+**文件名**：`Beta-1.3.405(1162)-20261210.apk`
 
 | 项目 | 值 |
 | --- | --- |
@@ -114,7 +114,7 @@
 | 大小 | 146MB（152504795 字节） |
 | SHA-256 | `bff03c16b34fb80a35c9566d7ecdea3b9e1ad2502e99d7098ebefbf163224a57` |
 | 下载源 | https://dl.max-c.com/app/heybox/heybox-beta.apk |
-| 抓取日期（北京时间） | 2026-12-09 06:58 |
+| 抓取日期（北京时间） | 2026-12-10 10:11 |
 
 <details><summary>权限列表（55 项）</summary>
 
