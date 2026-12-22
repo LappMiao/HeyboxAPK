@@ -23,7 +23,7 @@
 <!-- HEYBOX-ANALYSIS:START -->
 ## Release - 小黑盒 1.3.407 (1166)
 
-**文件名**：`Release-1.3.407(1166)-20261222.apk`
+**文件名**：`Release-1.3.407(1166)-20261223.apk`
 
 | 项目 | 值 |
 | --- | --- |
@@ -37,7 +37,7 @@
 | 大小 | 155MB（162463723 字节） |
 | SHA-256 | `80108b8c889b92d22dd6ac859ed148dae63c5d62ef0de416c512d971de15a2d0` |
 | 下载源 | https://dl.max-c.com/app/heybox/heybox-release.apk |
-| 抓取日期（北京时间） | 2026-12-22 14:20 |
+| 抓取日期（北京时间） | 2026-12-23 02:39 |
 
 <details><summary>权限列表（55 项）</summary>
 
@@ -98,23 +98,23 @@
 - `com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO`
 
 </details>
-## Beta - 小黑盒 1.3.407 (1166)
+## Beta - 小黑盒 1.3.408 (1167)
 
-**文件名**：`Beta-1.3.407(1166)-20261222.apk`
+**文件名**：`Beta-1.3.408(1167)-20261223.apk`
 
 | 项目 | 值 |
 | --- | --- |
 | 应用名称 | 小黑盒 |
 | 包名 | `com.max.xiaoheihe` |
-| 版本名称 | 1.3.407 |
-| 版本号 | 1166 |
+| 版本名称 | 1.3.408 |
+| 版本号 | 1167 |
 | 最低支持 SDK | API 23（Android 6.0 (Marshmallow)） |
 | 目标 SDK | API 34（Android 14） |
 | 支持 ABI | arm64-v8a |
-| 大小 | 155MB（161694735 字节） |
-| SHA-256 | `464641e985e6599565a9550733cd96ff0e589a27c0d8948b03294e7c2b79ce7e` |
+| 大小 | 155MB（161697007 字节） |
+| SHA-256 | `ec0dd0cf6b1dd7b6d991f1999436df9c6dd291fe7b3ffa584021f3b2b1920266` |
 | 下载源 | https://dl.max-c.com/app/heybox/heybox-beta.apk |
-| 抓取日期（北京时间） | 2026-12-22 14:20 |
+| 抓取日期（北京时间） | 2026-12-23 02:39 |
 
 <details><summary>权限列表（55 项）</summary>
 
